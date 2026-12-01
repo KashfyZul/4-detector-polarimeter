@@ -1,0 +1,335 @@
+{
+  "rows": {
+    "recorded": 161,
+    "used": 161,
+    "dropped": 0,
+    "dropped_frac": 0.0,
+    "reasons": {}
+  },
+  "n_used": 161,
+  "n_sweep": 150,
+  "n_anchor": 11,
+  "duration_min": 6.863928550000001,
+  "axes": {
+    "s1": {
+      "axis": "s1",
+      "coef": [
+        0.6035331234550596,
+        -0.5257470844567462,
+        0.6180123948177573
+      ],
+      "gain": 1.011237631850481,
+      "gain_se": 0.0013627050067374041,
+      "offset": -0.0061966673635424074,
+      "offset_se": 0.0005683120362617241,
+      "gain_with_offset": 1.0113627312296798,
+      "rms": 0.009344596580192056,
+      "rms_deg": 0.5354059452973872,
+      "max_abs_resid": 0.02014995976805467,
+      "rms_unit_gain": 0.011188796508017745,
+      "rms_with_offset": 0.007049251060614614,
+      "cv_rms": 0.009492466086684715,
+      "floor": 0.0022401543537578492,
+      "floor_fb": 0.001925049103493169,
+      "floor_fb_blocks": 0.001925049103493169,
+      "floor_fb_frames": 0.000759798065686649,
+      "floor_pax": 0.0011456340942030286,
+      "rms_over_floor": 4.171407458828243,
+      "excess_rms": 0.009072110764197979,
+      "blocks": [
+        {
+          "n": 41,
+          "gain": 1.0096562866633105,
+          "sigma_deg": 0.16927435425898907,
+          "angle_to_all_deg": 0.13711617053447975
+        },
+        {
+          "n": 40,
+          "gain": 1.0120397271568562,
+          "sigma_deg": 0.17998643694772776,
+          "angle_to_all_deg": 0.1852767523548345
+        },
+        {
+          "n": 40,
+          "gain": 1.0121514941400978,
+          "sigma_deg": 0.1321801531507382,
+          "angle_to_all_deg": 0.2965025323416035
+        },
+        {
+          "n": 40,
+          "gain": 1.0122957294922343,
+          "sigma_deg": 0.13583612758865718,
+          "angle_to_all_deg": 0.11618206885049871
+        }
+      ],
+      "block_spread_deg": 0.43110622301595913,
+      "block_spread_excess_deg": 0.0,
+      "resid_slope_per_min": -0.00025780601528902164,
+      "resid_slope_deg_per_min": -0.014771196609146114,
+      "anchor_resid_rms": 0.007624755113937985
+    },
+    "s3": {
+      "axis": "s3",
+      "coef": [
+        0.1357552449944224,
+        -0.6114564315125395,
+        -0.7840832000037028
+      ],
+      "gain": 1.0035411893438113,
+      "gain_se": 0.001893089276452401,
+      "offset": 0.010277776864912824,
+      "offset_se": 0.000768306100496985,
+      "gain_with_offset": 1.005655425169568,
+      "rms": 0.013940469394441055,
+      "rms_deg": 0.798730060732767,
+      "max_abs_resid": 0.028204590768676097,
+      "rms_unit_gain": 0.014095468088059612,
+      "rms_with_offset": 0.009529945255832721,
+      "cv_rms": 0.014070428335797608,
+      "floor": 0.0027138281544655148,
+      "floor_fb": 0.0024541465399055052,
+      "floor_fb_blocks": 0.0024541465399055052,
+      "floor_fb_frames": 0.0011653182412408266,
+      "floor_pax": 0.00115845932714081,
+      "rms_over_floor": 5.136828347624912,
+      "excess_rms": 0.013673764064272063,
+      "blocks": [
+        {
+          "n": 41,
+          "gain": 1.0059710155973152,
+          "sigma_deg": 0.2638496344152242,
+          "angle_to_all_deg": 0.07532008426838753
+        },
+        {
+          "n": 40,
+          "gain": 1.0054986556252958,
+          "sigma_deg": 0.21968516341587518,
+          "angle_to_all_deg": 0.2068580291522595
+        },
+        {
+          "n": 40,
+          "gain": 1.004552247029934,
+          "sigma_deg": 0.20907142038801615,
+          "angle_to_all_deg": 0.11010322493244964
+        },
+        {
+          "n": 40,
+          "gain": 1.0076414658136923,
+          "sigma_deg": 0.209411637479656,
+          "angle_to_all_deg": 0.04231798591762953
+        }
+      ],
+      "block_spread_deg": 0.23408257149698397,
+      "block_spread_excess_deg": 0.0,
+      "resid_slope_per_min": 0.00035608195281720557,
+      "resid_slope_deg_per_min": 0.020401993057202392,
+      "anchor_resid_rms": 0.015269386195346138
+    }
+  },
+  "alpha": [
+    0.6035331234550596,
+    -0.5257470844567462,
+    0.6180123948177573
+  ],
+  "beta": [
+    0.1357552449944224,
+    -0.6114564315125395,
+    -0.7840832000037028
+  ],
+  "ab_angle_deg": 94.58762684538246,
+  "ab_cos": -0.07998366578210742,
+  "rho_max_measured": 1.05093964651115,
+  "rho_max_predicted": 1.0392226257073638,
+  "s2_check": {
+    "available": true,
+    "rms": 0.08071872842401746,
+    "corr": 0.9649252383564205
+  },
+  "naive": {
+    "s1_diff_mean": 0.041123950659040384,
+    "s1_diff_std": 0.5184297128538795,
+    "s3_diff_mean": -0.1292757245536027,
+    "s3_diff_std": 1.0821808472290326,
+    "ellipticity_diff_mean_deg": -4.285708094454376,
+    "ellipticity_diff_std_deg": 36.57199329034579
+  },
+  "invariants": {
+    "sumA": {
+      "mean": 0.9818778245308961,
+      "cv_pct": 0.7762154808091762,
+      "sop_dependent_r2": 0.8466810511842627
+    },
+    "sumB": {
+      "mean": 0.9823929487280324,
+      "cv_pct": 1.3589142262814786,
+      "sop_dependent_r2": 0.9457925953744282
+    },
+    "S0": {
+      "mean": 0.9821353866294643,
+      "cv_pct": 1.0296196540486369,
+      "sop_dependent_r2": 0.9514091509548275
+    },
+    "pax_power": {
+      "mean_dbm": -0.09997814138509319,
+      "cv_pct": 1.2976719414145899,
+      "corr_with_fb_S0": -0.359699880002786
+    }
+  },
+  "dop": {
+    "mean": 1.0005991173913045,
+    "min": 0.9946209
+  },
+  "n_range": {
+    "A_H": {
+      "min": -0.0003298439169497604,
+      "max": 0.9699606804657762,
+      "frac_outside": 0.0
+    },
+    "A_V": {
+      "min": 0.003503116648844051,
+      "max": 0.9922202358686839,
+      "frac_outside": 0.0
+    },
+    "B_H": {
+      "min": 2.2279258528021644e-05,
+      "max": 0.9752351102336296,
+      "frac_outside": 0.0
+    },
+    "B_V": {
+      "min": 0.0011149620157420634,
+      "max": 0.9869595215090939,
+      "frac_outside": 0.0
+    }
+  },
+  "anchors": {
+    "n": 11,
+    "pax_std_deg": 9.880926458956113,
+    "fb_s1_std": 0.09638543916969067,
+    "fb_s3_std": 0.0919428932814628
+  },
+  "coverage": {
+    "min_eig": 0.2887571221751802,
+    "max_gap_deg": 17.855720666614694
+  },
+  "checks": [
+    {
+      "name": "s1: gain |alpha|",
+      "value": "1.0112 +- 0.0014",
+      "limit": "1 +- 0.03",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "name": "s1: zero offset",
+      "value": "-0.0062 +- 0.0006",
+      "limit": "|c0| <= 0.02",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "name": "s1: residual rms",
+      "value": "0.0093 (0.54 deg), floor 0.0022",
+      "limit": "<= 0.02",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "name": "s1: stability (time blocks)",
+      "value": "axis moved 0.43 deg, 0.00 beyond noise",
+      "limit": "excess <= 2.0 deg",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "name": "s3: gain |beta|",
+      "value": "1.0035 +- 0.0019",
+      "limit": "1 +- 0.03",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "name": "s3: zero offset",
+      "value": "+0.0103 +- 0.0008",
+      "limit": "|c0| <= 0.02",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "name": "s3: residual rms",
+      "value": "0.0139 (0.80 deg), floor 0.0027",
+      "limit": "<= 0.02",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "name": "s3: stability (time blocks)",
+      "value": "axis moved 0.23 deg, 0.00 beyond noise",
+      "limit": "excess <= 2.0 deg",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "name": "analyser axes orthogonal",
+      "value": "angle(alpha,beta) = 94.6 deg, a.b = -0.080",
+      "limit": "|a.b| <= 0.1",
+      "status": "PASS",
+      "note": "s3 picks up s1 content and the orthogonality assumed by stokes.py is violated by this much; compare with linear_input.py's a.b"
+    },
+    {
+      "name": "usable steps",
+      "value": "161 of 161",
+      "limit": "dropped <= 10 %",
+      "status": "PASS",
+      "note": "dropping clipped/failed steps can make the data look cleaner than the instrument is"
+    },
+    {
+      "name": "detectors inside calibrated range",
+      "value": "worst A_H: 0 % of steps outside n = -0.02..1.02",
+      "limit": "<= 5 %",
+      "status": "PASS",
+      "note": "the stored v_max/v_min do not cover the signal"
+    },
+    {
+      "name": "sphere coverage",
+      "value": "min eig 0.289, biggest gap 18 deg",
+      "limit": "eig >= 0.1, gap <= 50.0 deg",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "name": "PAX DOP",
+      "value": "mean 1.001, min 0.995",
+      "limit": ">= 0.95",
+      "status": "PASS",
+      "note": "light not fully polarised: the rotation model needs DOP ~ 1"
+    }
+  ],
+  "verdict": "PASS",
+  "fit": {
+    "alpha": [
+      0.6035331234550596,
+      -0.5257470844567462,
+      0.6180123948177573
+    ],
+    "beta": [
+      0.1357552449944224,
+      -0.6114564315125395,
+      -0.7840832000037028
+    ],
+    "gain_s1": 1.011237631850481,
+    "gain_s3": 1.0035411893438113
+  },
+  "thresholds": {
+    "gain_tol": 0.03,
+    "offset_tol": 0.02,
+    "rms_tol": 0.02,
+    "stability_deg": 2.0,
+    "ortho_tol": 0.1,
+    "drop_frac": 0.1,
+    "range_frac": 0.05,
+    "min_eig": 0.1,
+    "max_gap_deg": 50.0,
+    "min_dop": 0.95
+  },
+  "calib": "acquisition"
+}
